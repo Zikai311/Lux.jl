@@ -51,36 +51,36 @@ Optimization.jl performs state estimation, which effectively means for a functio
 :::
 
 ```
-Iteration:     1, Loss: 3.447042e-01
-Iteration:    25, Loss: 7.436666e-02
-Iteration:    50, Loss: 2.427653e-02
-Iteration:    75, Loss: 4.799756e-02
-Iteration:   100, Loss: 1.988108e-01
-Iteration:   100, Loss: 2.121961e-02
-Iteration:     1, Loss: 5.185390e-01
-Iteration:    25, Loss: 3.545376e-02
-Iteration:     1, Loss: 3.447947e-02
-Iteration:    25, Loss: 4.512208e-02
-Iteration:    50, Loss: 3.561671e-02
-Iteration:    75, Loss: 3.293743e-02
-Iteration:   100, Loss: 3.125974e-02
-Iteration:   125, Loss: 2.981124e-02
-Iteration:   150, Loss: 2.836728e-02
-Iteration:   175, Loss: 2.690948e-02
-Iteration:   200, Loss: 2.541728e-02
-Iteration:   225, Loss: 2.386686e-02
-Iteration:   250, Loss: 2.236221e-02
-Iteration:   275, Loss: 2.092475e-02
-Iteration:   300, Loss: 1.953908e-02
-Iteration:   325, Loss: 1.821496e-02
-Iteration:   350, Loss: 1.696708e-02
-Iteration:   375, Loss: 1.576864e-02
-Iteration:   400, Loss: 2.901537e-02
-Iteration:   425, Loss: 1.970421e-02
-Iteration:   450, Loss: 1.659403e-02
-Iteration:   475, Loss: 1.517783e-02
-Iteration:   500, Loss: 1.406469e-02
-Iteration:   500, Loss: 1.406469e-02
+Iteration:     1, Loss: 2.068139e-01
+Iteration:    25, Loss: 1.547643e-01
+Iteration:    50, Loss: 3.513916e-02
+Iteration:    75, Loss: 7.760565e-02
+Iteration:   100, Loss: 2.235930e-01
+Iteration:   100, Loss: 3.476668e-02
+Iteration:     1, Loss: 9.611762e-01
+Iteration:    25, Loss: 4.902226e-02
+Iteration:     1, Loss: 4.448619e-02
+Iteration:    25, Loss: 4.746778e-02
+Iteration:    50, Loss: 3.325626e-02
+Iteration:    75, Loss: 2.840838e-02
+Iteration:   100, Loss: 2.517167e-02
+Iteration:   125, Loss: 2.202767e-02
+Iteration:   150, Loss: 1.813625e-02
+Iteration:   175, Loss: 1.533621e-02
+Iteration:   200, Loss: 1.500260e-02
+Iteration:   225, Loss: 1.360885e-02
+Iteration:   250, Loss: 1.229547e-02
+Iteration:   275, Loss: 1.107878e-02
+Iteration:   300, Loss: 1.678662e-02
+Iteration:   325, Loss: 1.164631e-02
+Iteration:   350, Loss: 1.018517e-02
+Iteration:   375, Loss: 9.174256e-03
+Iteration:   400, Loss: 8.384962e-03
+Iteration:   425, Loss: 7.568609e-03
+Iteration:   450, Loss: 1.722314e-02
+Iteration:   475, Loss: 1.027873e-02
+Iteration:   500, Loss: 8.302297e-03
+Iteration:   500, Loss: 7.567917e-03
 
 ```
 
@@ -95,9 +95,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+  CPU: 4 × Intel(R) Xeon(R) 6973P-C
   WORD_SIZE: 64
-  LLVM: libLLVM-20.1.8 (ORCJIT, icelake-server)
+  LLVM: libLLVM-20.1.8 (ORCJIT, graniterapids)
   GC: Built with stock GC
 Threads: 4 default, 1 interactive, 4 GC (on 4 virtual cores)
 Environment:
